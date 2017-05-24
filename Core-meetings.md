@@ -1,0 +1,1 @@
+Select the date from the sidebar on the right side
